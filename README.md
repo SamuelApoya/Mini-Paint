@@ -81,15 +81,6 @@ java -cp out MiniPaintApp
 
 ---
 
-## Screenshots
-* Toolbar and drawing tools
-* Color picker and size controls
-* Canvas with shapes, text, and fill tool
-
-(See the report document for screenshots.)
-
----
-
 ## Notes
 * The application runs entirely locally.
 * No external libraries are required.
